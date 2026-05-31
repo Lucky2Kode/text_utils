@@ -2,7 +2,15 @@ import re
 import os
 
 
+def _clear(path: str) -> None:
+    if os.path.exists(path):
+        open(path, "w").close()
+        print(f"Cleared {path}")
+
+
 def remove_indexing(input_path: str, output_path: str) -> None:
+    _clear(output_path)
+
     with open(input_path, "r") as f:
         lines = f.readlines()
 

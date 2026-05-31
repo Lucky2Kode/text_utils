@@ -93,7 +93,14 @@ def group_entries(entries: list[tuple[str, str]]) -> dict[str, list[tuple[str, s
     return groups
 
 
+def _clear(path: str) -> None:
+    if os.path.exists(path):
+        open(path, "w").close()
+        print(f"Cleared {path}")
+
+
 def write_output(groups: dict[str, list[tuple[str, str]]], path: str) -> None:
+    _clear(path)
     ordered = [c for c in CATEGORY_ORDER if c in groups]
     for cat in groups:
         if cat not in ordered:

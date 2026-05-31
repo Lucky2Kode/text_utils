@@ -36,6 +36,7 @@ RemoveIndexing/
 ## Util 1 — Remove Indexing
 
 Strips numbered list prefixes (`1.`, `2.`, etc.) from each line and removes blank lines.
+The output file is automatically cleared before each run.
 
 ### Input format — `input/skip-prefix-input.txt`
 
@@ -87,6 +88,7 @@ API Community Manager
 
 Reads a plain-text file of article title + URL pairs, classifies each entry by
 keywords in the title, and writes a grouped output file.
+The output file is automatically cleared before each run.
 
 ### Input format — `input/parser-input.txt`
 
@@ -127,6 +129,7 @@ write_output(groups, "output/parser-output.txt")
 
 ```
 Parsed 4 entries
+Cleared output/parser-output.txt
 Output written to: output/parser-output.txt
   macOS: 1 item(s)
   Git: 1 item(s)

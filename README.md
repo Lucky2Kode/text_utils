@@ -6,8 +6,8 @@ A collection of Python text utilities. Each util lives in its own module and can
 
 | Module | File | What it does |
 |---|---|---|
-| `text_format` | `text_format/remove_indexing.py` | Strips numbered list prefixes, removes blank lines |
-| `text_parser` | `text_parser/links_parser.py` | Parses title+URL pairs, groups by category |
+| `text_format` | `text_format/remove_indexing.py` | Strips numbered list prefixes, removes blank lines, clears output before each run |
+| `text_parser` | `text_parser/links_parser.py` | Parses title+URL pairs, groups by category, clears output before each run |
 
 ## Project Structure
 
