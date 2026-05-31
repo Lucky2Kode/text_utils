@@ -1,0 +1,12 @@
+ACB
+Agent Scanner
+Anypoint Partner Manager
+Anypoint UI Platform
+API Community Manager
+API Designer and Catalog
+API Governance
+API Manager
+API Observability
+API Platform
+API Project Service
+API Runtime Control Plane

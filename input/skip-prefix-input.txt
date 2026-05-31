@@ -1,0 +1,15 @@
+1.	ACB
+2.	Agent Scanner
+
+3.	Anypoint Partner Manager
+4.	Anypoint UI Platform
+
+5.	API Community Manager
+6.	API Designer and Catalog
+7.	API Governance
+8.	API Manager
+9.	API Observability
+10.	API Platform
+11.	API Project Service
+12.	API Runtime Control Plane
+
